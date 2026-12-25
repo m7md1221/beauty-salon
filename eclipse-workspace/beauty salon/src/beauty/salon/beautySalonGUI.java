@@ -875,6 +875,7 @@ public class beautySalonGUI extends JFrame implements ActionListener{
 		        	      private void loadFile()
 		        	      {
 		        	    	  openFile1();
+		        	    	  if (Input == null) return; // first start: nothing saved yet
 		        	    	  customer aa; 
 		        	    	  try
 		        	    	  { 
@@ -947,6 +948,7 @@ public class beautySalonGUI extends JFrame implements ActionListener{
 		        	      private void loadFileser()
 		        	      {
 		        	    	  openFile1ser();
+		        	    	  if (Input == null) return; // first start: nothing saved yet
 		        	    	  service aa; 
 		        	    	  try
 		        	    	  { 
@@ -1040,6 +1042,7 @@ public class beautySalonGUI extends JFrame implements ActionListener{
 		        	      {
 		        	    	  
 		        	    	  openFile1app();
+		        	    	  if (Input == null || Input1 == null || Input2 == null || Input3 == null) return; // first start: nothing saved yet
 		        	    	  Appointment aa; 
 		        	    	  customer cust;
 		        	    	  service ser;
@@ -1136,6 +1139,7 @@ public class beautySalonGUI extends JFrame implements ActionListener{
 		        	      {
 		        	    	  
 		        	    	  openFile1but();
+		        	    	  if (Input4 == null) return; // first start: nothing saved yet
 		        	    	  
 		        	    	  int i;
 		        	    	  
